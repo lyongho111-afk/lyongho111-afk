@@ -61,6 +61,7 @@
 | 프로젝트 | 소개 | 주요 기술 | 링크 |
 | :--- | :--- | :--- | :---: |
 | **CampusRemarket** | 대학생 및 지역 상권 기반 중고 거래 & 마켓플레이스 플랫폼 | `Spring Boot` `MyBatis` `MySQL` `Docker` | [Repo](https://github.com/lyongho111-afk/Campus-Remarket) |
+| **ideafunding** | 아이디어 펀딩 웹 서비스 (JWT·소셜 로그인 및 클라우드 DB 연동) | `Node.js` `Express` `EJS` `MySQL` `Render` | [Repo](https://github.com/lyongho111-afk/ideafunding) |
 | **hiddengem** | JavaScript 기반의 웹 서비스 프로젝트 | `JavaScript` `Web` | [Repo](https://github.com/lyongho111-afk/hiddengem) |
 | **hgem-kw** | 키워드/위치 기반 기능 확장 프로젝트 | `JavaScript` `API` | [Repo](https://github.com/lyongho111-afk/hgem-kw) |
 | **CamMarket** | CampusRemarket의 기능 고도화 및 최종 실행 버전 | `Java` `Spring Boot` | [Repo](https://github.com/lyongho111-afk/CamMarket) |
