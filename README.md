@@ -60,7 +60,6 @@
   - 지도 마커 클러스터링 및 사용자 동선 기반 장소 추천 로직 구현
 * **🔗 링크**: [Live Demo](https://hgem-kw.onrender.com) | [GitHub Repository](https://github.com/lyongho111-afk/hgem-kw)
 
-> 💡 *참고: CampusRemarket, hiddengem 등 각 프로젝트의 상세 빌드 및 트러블슈팅 이력은 개별 레포지토리의 README에서 확인하실 수 있습니다. Render 서비스 특성상 초기 접속 시 콜드 스타트(Cold Start)로 인해 약 30~50초 정도 로딩이 걸릴 수 있습니다.*
 
 <br />
 
@@ -75,6 +74,8 @@
 * **🔗 링크**: [Live Demo](https://ideafunding.onrender.com) | [GitHub Repository](https://github.com/lyongho111-afk/ideafunding)
 
 <br />
+
+> 💡 *참고: CampusRemarket, hiddengem 등 각 프로젝트의 상세 빌드 및 트러블슈팅 이력은 개별 레포지토리의 README에서 확인하실 수 있습니다. Render 서비스 특성상 초기 접속 시 콜드 스타트(Cold Start)로 인해 약 30~50초 정도 로딩이 걸릴 수 있습니다.*
 
 ---
 
