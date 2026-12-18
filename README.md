@@ -26,9 +26,9 @@
 
 | 프로젝트 | 한 줄 소개 | 주요 기술 | 링크 |
 | :--- | :--- | :--- | :---: |
-| **CamMarket** | 대학생·지역 상권 기반 중고 거래 마켓플레이스 (최종) | `Java` `Spring Boot` `MyBatis` `MySQL` `Docker` | [Repo](https://github.com/lyongho111-afk/CamMarket) |
-| **ideafunding** | JWT·소셜 로그인 및 클라우드 DB 연동 아이디어 펀딩 서비스 | `Node.js` `Express` `EJS` `MySQL` `Render` | [Repo](https://github.com/lyongho111-afk/ideafunding) |
-| **hgem-kw** | 키워드·위치 기반 웹 서비스 기능 확장 프로젝트 | `JavaScript` `REST API` | [Repo](https://github.com/lyongho111-afk/hgem-kw) |
+| **CamMarket** | 대학생·지역 상권 기반 중고 거래 마켓플레이스 (최종) | `Java` `Spring Boot` `MyBatis` `MySQL` `Docker` | [Live](https://campus-remarket.onrender.com) · [Repo](https://github.com/lyongho111-afk/CamMarket) |
+| **ideafunding** | JWT·소셜 로그인 및 클라우드 DB 연동 아이디어 펀딩 서비스 | `Node.js` `Express` `EJS` `MySQL` `Render` | [Live](https://ideafunding.onrender.com) · [Repo](https://github.com/lyongho111-afk/ideafunding) |
+| **hgem-kw** | 키워드·위치 기반 웹 서비스 기능 확장 프로젝트 | `JavaScript` `REST API` | [Live](https://hgem.onrender.com) · [Repo](https://github.com/lyongho111-afk/hgem-kw) |
 
 > 💡 **이전 버전 & 상세 과정:**  
 > `CampusRemarket`(중기 버전), `hiddengem`(중기 버전) 등 개발 과정과 트러블슈팅은 각 저장소의 README에서 확인하실 수 있습니다.
@@ -41,4 +41,3 @@
   <img src="https://github-readme-stats.vercel.app/api?username=lyongho111-afk&show_icons=true&theme=tokyonight&hide_border=true" height="160" alt="GitHub Stats" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=lyongho111-afk&layout=compact&theme=tokyonight&hide_border=true" height="160" alt="Most Used Languages" />
 </div>
-
