@@ -1,7 +1,4 @@
 <!-- 헤더 타이틀 & 애니메이션 -->
-<div align="center">
-  <img src="https://capsule-render.vercel.app/render?type=waving&color=auto&height=220&section=header&text=Hello%2C%20I%27m%20Yongho!&fontSize=42&animation=fadeIn&fontAlignY=38" width="100%" />
-</div>
 
 <div align="center">
   <h2>👋 안녕하세요! 개발자 이용호입니다.</h2>
