@@ -31,7 +31,7 @@
 | **hgem-kw** | 키워드·위치 기반 웹 서비스 기능 확장 프로젝트 | `JavaScript` `REST API` | [Live](https://hgem.onrender.com) · [Repo](https://github.com/lyongho111-afk/hgem-kw) |
 
 > 💡 **이전 버전 & 상세 과정:**  
-> `CampusRemarket`(중기 버전), `hiddengem`(중기 버전) 등 개발 과정과 트러블슈팅은 각 저장소의 README에서 확인하실 수 있습니다.
+> `CampusRemarket`(중기 버전), `hiddengem`(중기 버전) 등 개발 과정과 트러블슈팅은 각 저장소의 README에서 확인하실 수 있습니다.<br/>
 > Live는 Render.com 특성상 평상시에는 중지되어 있어서 로딩에 시간이 걸릴 수 있습니다.
 
 ---
