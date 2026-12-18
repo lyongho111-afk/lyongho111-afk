@@ -1,6 +1,6 @@
 <!-- 헤더 타이틀 & 애니메이션 -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/render?type=waving&color=auto&height=220&section=header&text=Hello,%20I'm%20Yongho!%20🚀&fontSize=42&animation=fadeIn&fontAlignY=38" width="100%" />
+  <img src="https://capsule-render.vercel.app/render?type=waving&color=auto&height=220&section=header&text=Hello%2C%20I%27m%20Yongho!&fontSize=42&animation=fadeIn&fontAlignY=38" width="100%" />
 </div>
 
 <div align="center">
@@ -34,6 +34,7 @@
 
 <br />
 
+---
 
 ## 🚀 Featured Projects
 
@@ -49,17 +50,7 @@
 
 <br />
 
-### 💡 ideafunding (아이디어 크라우드 펀딩 플랫폼)
-> **창의적인 아이디어를 발굴하고 후원하는 JWT 기반 펀딩 서비스**
-* **개발 인원 / 기간**: 개인 프로젝트
-* **주요 기술**: `Node.js`, `Express`, `JWT`, `MySQL`, `EJS`, `Render`
-* **주요 기능 & 구현 성과**:
-  - JWT 기반의 안전한 사용자 인증/인가 및 소셜 로그인 연동
-  - 펀딩 진행률 실시간 계산, 후원 프로세스 및 트랜잭션 관리
-  - EJS 템플릿 엔진을 통한 직관적인 펀딩 상세 및 후원 현황 대시보드 구현
-* **🔗 링크**: [Live Demo](https://ideafunding.onrender.com) | [GitHub Repository](https://github.com/lyongho111-afk/ideafunding)
 
-<br />
 
 ### 📍 hgem-kw (키워드·위치 기반 웹 서비스)
 > **위치 정보와 맞춤형 키워드 필터링을 결합한 지역 탐색 웹 서비스**
@@ -75,7 +66,19 @@
 
 <br />
 
+### 💡 ideafunding (아이디어 크라우드 펀딩 플랫폼)
+> **창의적인 아이디어를 발굴하고 후원하는 JWT 기반 펀딩 서비스**
+* **개발 인원 / 기간**: 개인 프로젝트
+* **주요 기술**: `Node.js`, `Express`, `JWT`, `MySQL`, `EJS`, `Render`
+* **주요 기능 & 구현 성과**:
+  - JWT 기반의 안전한 사용자 인증/인가 및 소셜 로그인 연동
+  - 펀딩 진행률 실시간 계산, 후원 프로세스 및 트랜잭션 관리
+  - EJS 템플릿 엔진을 통한 직관적인 펀딩 상세 및 후원 현황 대시보드 구현
+* **🔗 링크**: [Live Demo](https://ideafunding.onrender.com) | [GitHub Repository](https://github.com/lyongho111-afk/ideafunding)
 
+<br />
+
+---
 
 ## 📊 GitHub Analytics
 
