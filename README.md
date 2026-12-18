@@ -1,44 +1,110 @@
+<!-- 헤더 타이틀 & 애니메이션 -->
 <div align="center">
+  <img src="https://capsule-render.vercel.app/render?type=waving&color=auto&height=220&section=header&text=Hello,%20I'm%20Yongho!%20🚀&fontSize=42&animation=fadeIn&fontAlignY=38" width="100%" />
+</div>
 
-# 안녕하세요! 개발자 이용호입니다. 🚀
-**아이디어를 실제 서비스로 구현하며, 탄탄한 백엔드와 직관적인 프론트엔드를 연결합니다.**
+<div align="center">
+  <h2>👋 안녕하세요! 개발자 이용호입니다.</h2>
+  <p><strong>"아이디어를 실제 서비스로 구현하며, 탄탄한 백엔드와 직관적인 프론트엔드를 연결합니다."</strong></p>
+  <p>사용자 경험을 개선하는 효율적인 아키텍처와 트러블슈팅을 즐기며, 지속 가능한 코드를 고민합니다.</p>
+</div>
+
+<div align="center">
+  <a href="mailto:lyongho111@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
+  <a href="https://github.com/lyongho111-afk"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+</div>
 
 <br />
 
-[![Email](https://img.shields.io/badge/Email-lyongho111%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:lyongho111@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-lyongho111--afk-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/lyongho111-afk)
-
-</div>
-
 ---
 
-## 🛠️ Tech Stack
+## 🛠️ Tech Stack & Ecosystem
 
-| 구분 | 기술 |
-| :--- | :--- |
-| **Backend** | ![Java](https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white) |
-| **Frontend** | ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) ![EJS](https://img.shields.io/badge/EJS-B4CA65?style=flat-square&logo=ejs&logoColor=black) |
-| **DB & DevOps** | ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![MyBatis](https://img.shields.io/badge/MyBatis-000000?style=flat-square) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Render](https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=black) |
+### 💻 Backend
+<img src="https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=openjdk&logoColor=white" /> <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" /> <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.dot.js&logoColor=white" /> <img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white" /> <img src="https://img.shields.io/badge/MyBatis-000000?style=for-the-badge&logo=data:image/svg+xml;base64,...&logoColor=white" alt="MyBatis" />
+
+### 🎨 Frontend
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" /> <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" /> <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" /> <img src="https://img.shields.io/badge/EJS-B4CA65?style=for-the-badge&logo=ejs&logoColor=black" />
+
+### 🗄️ Database & DevOps
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" /> <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" /> <img src="https://img.shields.io/badge/Render-000000?style=for-the-badge&logo=render&logoColor=white" /> <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" /> <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+
+<br />
 
 ---
 
 ## 🚀 Featured Projects
 
-| 프로젝트 | 한 줄 소개 | 주요 기술 | 링크 |
-| :--- | :--- | :--- | :---: |
-| **CamMarket** | 대학생·지역 상권 기반 중고 거래 마켓플레이스 (최종) | `Java` `Spring Boot` `MyBatis` `MySQL` `Docker` | [Live](https://campus-remarket.onrender.com) · [Repo](https://github.com/lyongho111-afk/CamMarket) |
-| **ideafunding** | JWT·소셜 로그인 및 클라우드 DB 연동 아이디어 펀딩 서비스 | `Node.js` `Express` `EJS` `MySQL` `Render` | [Live](https://ideafunding.onrender.com) · [Repo](https://github.com/lyongho111-afk/ideafunding) |
-| **hgem-kw** | 키워드·위치 기반 웹 서비스 기능 확장 프로젝트 | `JavaScript` `REST API` | [Live](https://hgem.onrender.com) · [Repo](https://github.com/lyongho111-afk/hgem-kw) |
+### 🛒 CamMarket (대학생·지역 상권 기반 중고 거래 마켓플레이스)
+> **대학생과 지역 소상공인을 잇는 온·오프라인 중고 거래 플랫폼**
+* **개발 인원 / 기간**: 팀 프로젝트(4인)
+* **주요 기술**: `Java`, `Spring Boot`, `MyBatis`, `MySQL`, `Docker`
+* **주요 기능 & 구현 성과**:
+  - 대학생 인증 및 지역 기반 매칭 알고리즘 구현
+  - MyBatis를 활용한 복잡한 다중 조건 상품 검색 쿼리 및 페이징 최적화
+  - Docker 컨테이너 기반 빌드 및 배포 자동화 파이프라인 구성
+* **🔗 링크**: [Live Demo](https://cammarket.onrender.com) | [GitHub Repository](https://github.com/lyongho111-afk/CamMarket)
 
-> 💡 **이전 버전 & 상세 과정:**  
-> `CampusRemarket`(중기 버전), `hiddengem`(중기 버전) 등 개발 과정과 트러블슈팅은 각 저장소의 README에서 확인하실 수 있습니다.<br/>
-> Live는 Render.com 특성상 평상시에는 중지되어 있어서 로딩에 시간이 걸릴 수 있습니다.
+<br />
+
+### 💡 ideafunding (아이디어 크라우드 펀딩 플랫폼)
+> **창의적인 아이디어를 발굴하고 후원하는 JWT 기반 펀딩 서비스**
+* **개발 인원 / 기간**: 개인 프로젝트
+* **주요 기술**: `Node.js`, `Express`, `JWT`, `MySQL`, `EJS`, `Render`
+* **주요 기능 & 구현 성과**:
+  - JWT 기반의 안전한 사용자 인증/인가 및 소셜 로그인 연동
+  - 펀딩 진행률 실시간 계산, 후원 프로세스 및 트랜잭션 관리
+  - EJS 템플릿 엔진을 통한 직관적인 펀딩 상세 및 후원 현황 대시보드 구현
+* **🔗 링크**: [Live Demo](https://ideafunding.onrender.com) | [GitHub Repository](https://github.com/lyongho111-afk/ideafunding)
+
+<br />
+
+### 📍 hgem-kw (키워드·위치 기반 웹 서비스)
+> **위치 정보와 맞춤형 키워드 필터링을 결합한 지역 탐색 웹 서비스**
+* **개발 인원 / 기간**: 팀 프로젝트(4인)
+* **주요 기술**: `JavaScript (ES6+)`, `REST API`, `Kakao/Google Maps API`, `CSS3`
+* **주요 기능 & 구현 성과**:
+  - 사용자 위치 기반 실시간 장소 검색 및 키워드 기반 정밀 필터링 기능
+  - 비동기 REST API 통신 및 UI 상태 관리를 통한 자연스러운 사용자 인터랙션
+  - 지도 마커 클러스터링 및 사용자 동선 기반 장소 추천 로직 구현
+* **🔗 링크**: [Live Demo](https://hgem-kw.onrender.com) | [GitHub Repository](https://github.com/lyongho111-afk/hgem-kw)
+
+> 💡 *참고: CampusRemarket, hiddengem 등 각 프로젝트의 상세 빌드 및 트러블슈팅 이력은 개별 레포지토리의 README에서 확인하실 수 있습니다. Render 서비스 특성상 초기 접속 시 콜드 스타트(Cold Start)로 인해 약 30~50초 정도 로딩이 걸릴 수 있습니다.*
+
+<br />
 
 ---
 
-## 📊 GitHub Stats
+## 📊 GitHub Analytics
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=lyongho111-afk&show_icons=true&theme=tokyonight&hide_border=true" height="160" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=lyongho111-afk&layout=compact&theme=tokyonight&hide_border=true" height="160" alt="Most Used Languages" />
+  <table border="0">
+    <tr>
+      <td>
+        <img src="https://github-readme-stats.vercel.app/api?username=lyongho111-afk&show_icons=true&theme=dark&hide_border=true&count_private=true" height="180px" alt="yongho lee's GitHub stats" />
+      </td>
+      <td>
+        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=lyongho111-afk&layout=compact&theme=dark&hide_border=true&langs_count=6" height="180px" alt="Top Languages" />
+      </td>
+    </tr>
+  </table>
+</div>
+
+<div align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=lyongho111-afk&theme=dark&hide_border=true" alt="GitHub Streak" />
+</div>
+
+<br />
+
+---
+
+## 🌱 My Philosophy & Growth
+* **문제를 파고드는 집요함**: 에러 로그와 비효율적인 쿼리를 분석하고 개선하는 과정에서 성취감을 느낍니다.
+* **사용자 중심 개발**: 기술 자체보다 기술이 해결하는 사용자의 실제 불편함에 집중합니다.
+* **지속 가능한 기록**: 구현한 기능과 마주한 트러블슈팅 경험을 기록하여 팀원들과 공유하는 것을 지향합니다.
+
+<br />
+
+<div align="center">
+  🚀 <em>꾸준히 성장하고 가치를 만들어내는 개발자가 되겠습니다. 방문해 주셔서 감사합니다!</em>
 </div>
