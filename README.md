@@ -7,12 +7,13 @@
 </div>
 
 <div align="center">
-  <a href="mailto:lyongho111@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
-  <a href="https://github.com/lyongho111-afk"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="mailto:lyongho111@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=flat&logo=gmail&logoColor=white&labelColor=D14836" height="32" alt="Gmail" /></a>
+  <a href="https://github.com/lyongho111-afk"><img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white&labelColor=181717" height="32" alt="GitHub" /></a>
 </div>
 
 <br />
 
+---
 
 ### 💻 Backend
 <p>
