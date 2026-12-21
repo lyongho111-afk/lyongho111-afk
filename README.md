@@ -33,47 +33,83 @@
 <br />
 
 ---
-
 ## 🚀 Featured Projects
 
 ### 🛒 CamMarket (대학생·지역 상권 기반 중고 거래 마켓플레이스)
-> **대학생과 지역 소상공인을 잇는 온·오프라인 중고 거래 플랫폼**
-* **개발 인원 / 기간**: 팀 프로젝트(4인)
-* **주요 기술**: `Java`, `Spring Boot`, `MyBatis`, `MySQL`, `Docker`
-* **주요 기능 & 구현 성과**:
-  - 대학생 인증 및 지역 기반 매칭 알고리즘 구현
-  - MyBatis를 활용한 복잡한 다중 조건 상품 검색 쿼리 및 페이징 최적화
-  - Docker 컨테이너 기반 빌드 및 배포 자동화 파이프라인 구성
-* **🔗 링크**: [Live Demo](https://cammarket.onrender.com) | [GitHub Repository](https://github.com/lyongho111-afk/CamMarket)
+> *대학생과 지역 소상공인을 잇는 온·오프라인 중고 거래 플랫폼*
 
-<br />
-
-
+<table>
+  <tr>
+    <td width="60%" valign="top">
+      <ul>
+        <li><b>개발 인원 / 기간</b> : 팀 프로젝트(4인)</li>
+        <li><b>주요 기술</b> : <code>Java</code>, <code>Spring Boot</code>, <code>MyBatis</code>, <code>MySQL</code>, <code>Docker</code></li>
+        <li><b>주요 기능 &amp; 구현 성과</b> :
+          <ul>
+            <li>대학생 인증 및 지역 기반 매칭 알고리즘 구현</li>
+            <li>MyBatis를 활용한 복잡한 다중 조건 상품 검색 쿼리 및 페이징 최적화</li>
+            <li>Docker 컨테이너 기반 빌드 및 배포 자동화 파이프라인 구성</li>
+          </ul>
+        </li>
+        <li><b>🔗 링크</b> : <a href="기존_Live_Demo_주소">Live Demo</a> | <a href="기존_GitHub_Repository_주소">GitHub Repository</a></li>
+      </ul>
+    </td>
+    <td width="40%" align="center" valign="middle">
+      <img src="https://placehold.co/600x400/png?text=CamMarket+Screenshot" alt="CamMarket 스크린샷" width="100%" />
+    </td>
+  </tr>
+</table>
 
 ### 📍 hgem-kw (키워드·위치 기반 웹 서비스)
-> **위치 정보와 맞춤형 키워드 필터링을 결합한 지역 탐색 웹 서비스**
-* **개발 인원 / 기간**: 팀 프로젝트(4인)
-* **주요 기술**: `JavaScript (ES6+)`, `REST API`, `Kakao/Google Maps API`, `CSS3`
-* **주요 기능 & 구현 성과**:
-  - 사용자 위치 기반 실시간 장소 검색 및 키워드 기반 정밀 필터링 기능
-  - 비동기 REST API 통신 및 UI 상태 관리를 통한 자연스러운 사용자 인터랙션
-  - 지도 마커 클러스터링 및 사용자 동선 기반 장소 추천 로직 구현
-* **🔗 링크**: [Live Demo](https://hgem-kw.onrender.com) | [GitHub Repository](https://github.com/lyongho111-afk/hgem-kw)
+> *위치 정보와 맞춤형 키워드 필터링을 결합한 지역 탐색 웹 서비스*
 
-
-<br />
+<table>
+  <tr>
+    <td width="60%" valign="top">
+      <ul>
+        <li><b>개발 인원 / 기간</b> : 팀 프로젝트(4인)</li>
+        <li><b>주요 기술</b> : <code>JavaScript (ES6+)</code>, <code>REST API</code>, <code>Kakao/Google Maps API</code>, <code>CSS3</code></li>
+        <li><b>주요 기능 &amp; 구현 성과</b> :
+          <ul>
+            <li>사용자 위치 기반 실시간 장소 검색 및 키워드 기반 정밀 필터링 기능</li>
+            <li>비동기 REST API 통신 및 UI 상태 관리를 통한 자연스러운 사용자 인터랙션</li>
+            <li>지도 마커 클러스터링 및 사용자 동선 기반 장소 추천 로직 구현</li>
+          </ul>
+        </li>
+        <li><b>🔗 링크</b> : <a href="기존_Live_Demo_주소">Live Demo</a> | <a href="기존_GitHub_Repository_주소">GitHub Repository</a></li>
+      </ul>
+    </td>
+    <td width="40%" align="center" valign="middle">
+      <img src="https://placehold.co/600x400/png?text=hgem-kw+Screenshot" alt="hgem-kw 스크린샷" width="100%" />
+    </td>
+  </tr>
+</table>
 
 ### 💡 ideafunding (아이디어 크라우드 펀딩 플랫폼)
-> **창의적인 아이디어를 발굴하고 후원하는 JWT 기반 펀딩 서비스**
-* **개발 인원 / 기간**: 개인 프로젝트
-* **주요 기술**: `Node.js`, `Express`, `JWT`, `MySQL`, `EJS`, `Render`
-* **주요 기능 & 구현 성과**:
-  - JWT 기반의 안전한 사용자 인증/인가 및 소셜 로그인 연동
-  - 펀딩 진행률 실시간 계산, 후원 프로세스 및 트랜잭션 관리
-  - EJS 템플릿 엔진을 통한 직관적인 펀딩 상세 및 후원 현황 대시보드 구현
-* **🔗 링크**: [Live Demo](https://ideafunding.onrender.com) | [GitHub Repository](https://github.com/lyongho111-afk/ideafunding)
+> *창의적인 아이디어를 발굴하고 후원하는 JWT 기반 펀딩 서비스*
 
-<br />
+<table>
+  <tr>
+    <td width="60%" valign="top">
+      <ul>
+        <li><b>개발 인원 / 기간</b> : 개인 프로젝트</li>
+        <li><b>주요 기술</b> : <code>Node.js</code>, <code>Express</code>, <code>JWT</code>, <code>MySQL</code>, <code>EJS</code>, <code>Render</code></li>
+        <li><b>주요 기능 &amp; 구현 성과</b> :
+          <ul>
+            <li>JWT 기반의 안전한 사용자 인증/인가 및 소셜 로그인 연동</li>
+            <li>펀딩 진행률 실시간 계산, 후원 프로세스 및 트랜잭션 관리</li>
+            <li>EJS 템플릿 엔진을 통한 직관적인 펀딩 상세 및 후원 현황 대시보드 구현</li>
+          </ul>
+        </li>
+        <li><b>🔗 링크</b> : <a href="기존_Live_Demo_주소">Live Demo</a> | <a href="기존_GitHub_Repository_주소">GitHub Repository</a></li>
+      </ul>
+    </td>
+    <td width="40%" align="center" valign="middle">
+      <img src="https://placehold.co/600x400/png?text=ideafunding+Screenshot" alt="ideafunding 스크린샷" width="100%" />
+    </td>
+  </tr>
+</table>
+
 
 > 💡 *참고: CampusRemarket, hiddengem 등 각 프로젝트의 상세 빌드 및 트러블슈팅 이력은 개별 레포지토리의 README에서 확인하실 수 있습니다. Render 서비스 특성상 초기 접속 시 콜드 스타트(Cold Start)로 인해 약 30~50초 정도 로딩이 걸릴 수 있습니다.*
 
