@@ -55,7 +55,7 @@
       </ul>
     </td>
     <td width="40%" align="center" valign="middle">
-      <img src="/img/i.jpg" alt="CamMarket 스크린샷" width="100%" />
+      <img src="./img/i.jpg" alt="CamMarket 스크린샷" width="100%" />
     </td>
   </tr>
 </table>
@@ -80,7 +80,7 @@
       </ul>
     </td>
     <td width="40%" align="center" valign="middle">
-      <img src="/img/2.jpg" alt="hgem-kw 스크린샷" width="100%" />
+      <img src="./img/2.jpg" alt="hgem-kw 스크린샷" width="100%" />
     </td>
   </tr>
 </table>
@@ -105,7 +105,7 @@
       </ul>
     </td>
     <td width="40%" align="center" valign="middle">
-      <img src="/img/3.jpg" alt="ideafunding 스크린샷" width="100%" />
+      <img src="./img/3.jpg" alt="ideafunding 스크린샷" width="100%" />
     </td>
   </tr>
 </table>
