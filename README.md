@@ -55,7 +55,7 @@
       </ul>
     </td>
     <td width="40%" align="center" valign="middle">
-      <img src="https://raw.githubusercontent.com/lyongho111-afk/lyongho111-afk/main/img/1.jpg" alt="CamMarket 스크린샷" width="100%" />
+      <img src="https://raw.githubusercontent.com/lyongho111-afk/lyongho111-afk/main/img/1.JPG" alt="CamMarket 스크린샷" width="100%" />
     </td>
   </tr>
 </table>
@@ -80,7 +80,7 @@
       </ul>
     </td>
     <td width="40%" align="center" valign="middle">
-      <img src="https://raw.githubusercontent.com/lyongho111-afk/lyongho111-afk/main/img/2.jpg" alt="hgem-kw 스크린샷" width="100%" />
+      <img src="https://raw.githubusercontent.com/lyongho111-afk/lyongho111-afk/main/img/2.JPG" alt="hgem-kw 스크린샷" width="100%" />
     </td>
   </tr>
 </table>
@@ -105,7 +105,7 @@
       </ul>
     </td>
     <td width="40%" align="center" valign="middle">
-      <img src="https://raw.githubusercontent.com/lyongho111-afk/lyongho111-afk/main/img/1.jpg" alt="ideafunding 스크린샷" width="100%" />
+      <img src="https://raw.githubusercontent.com/lyongho111-afk/lyongho111-afk/main/img/3.JPG" alt="ideafunding 스크린샷" width="100%" />
     </td>
   </tr>
 </table>
